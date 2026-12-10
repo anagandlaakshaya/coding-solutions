@@ -1,3 +1,3 @@
-select * 
-from CITY
-where COUNTRYCODE  = 'JPN';
+SELECT NAME
+ FROM CITY
+WHERE COUNTRYCODE = 'JPN';
