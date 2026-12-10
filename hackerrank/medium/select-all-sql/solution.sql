@@ -1,4 +1,1 @@
-SELECT NAME
-from CITY
-where POPULATION > 120000
-and COUNTRYCODE = 'USA';
+select * from CITY
